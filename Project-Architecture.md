@@ -29,3 +29,30 @@ The application is built using a combination of computer vision libraries and a 
 
 ### Workflow Diagram
 
+User Action (Select File)
+|
+v
+Tkinter GUI (app.py)
+|
++---------------------> Spawns a new Thread
+| |
+| v
+| Video/Image Processing (OpenCV)
+| |
+| v
+| Pothole Detection & Tracking (YOLOv8)
+| |
+| v
+| Draw Bounding Boxes (OpenCV)
+| |
+| v
++---------------------< Receives annotated frame & stats
+|
+v
+Update UI Components
+
+Display Frame (Tkinter Label)
+
+Update Text Results (Tkinter Text)
+
+Update Graph (Matplotlib Canvas)
