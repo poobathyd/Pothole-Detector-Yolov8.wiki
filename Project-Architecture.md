@@ -27,30 +27,16 @@ The application is built using a combination of computer vision libraries and a 
 
 ### Workflow Diagram
 
-User Action (Select File)
-|
-v
-Tkinter GUI (app.py)
-|
-+---------------------> Spawns a new Thread
-| |
-| v
-| Video/Image Processing (OpenCV)
-| |
-| v
-| Pothole Detection & Tracking (YOLOv8)
-| |
-| v
-| Draw Bounding Boxes (OpenCV)
-| |
-| v
-+---------------------< Receives annotated frame & stats
-|
-v
-Update UI Components
+graph TD
+A[User Selects File] --> B{Tkinter GUI};
+B --> C{Spawns Background Thread};
+C --> D[Read Image/Video Frame with OpenCV];
+D --> E[Detect & Track Potholes with YOLOv8];
+E --> F[Draw Bounding Boxes on Frame];
+F --> G{Send Annotated Frame & Stats to Main Thread};
+G --> B;
+B --> H[Update Image Display];
+B --> I[Update Text Results];
+B --> J[Update Graph];
 
-Display Frame (Tkinter Label)
-
-Update Text Results (Tkinter Text)
-
-Update Graph (Matplotlib Canvas)
+undefined
