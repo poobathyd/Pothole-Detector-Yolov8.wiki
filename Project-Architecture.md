@@ -26,17 +26,16 @@ The application is built using a combination of computer vision libraries and a 
     *   The main UI thread communicates with the background thread to receive processed frames and statistics, ensuring a smooth user experience.
 
 ### Workflow Diagram
-
+```mermaid
 graph TD
-A[User Selects File] --> B{Tkinter GUI};
-B --> C{Spawns Background Thread};
-C --> D[Read Image/Video Frame with OpenCV];
-D --> E[Detect & Track Potholes with YOLOv8];
-E --> F[Draw Bounding Boxes on Frame];
-F --> G{Send Annotated Frame & Stats to Main Thread};
-G --> B;
-B --> H[Update Image Display];
-B --> I[Update Text Results];
-B --> J[Update Graph];
-
-undefined
+    A[User Selects File] --> B{Tkinter GUI};
+    B --> C{Spawns Background Thread};
+    C --> D[Read Image/Video Frame with OpenCV];
+    D --> E[Detect & Track Potholes with YOLOv8];
+    E --> F[Draw Bounding Boxes on Frame];
+    F --> G{Send Annotated Frame & Stats to Main Thread};
+    G --> B;
+    B --> H[Update Image Display];
+    B --> I[Update Text Results];
+    B --> J[Update Graph];
+```
