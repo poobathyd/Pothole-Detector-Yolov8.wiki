@@ -1,5 +1,3 @@
-# Project Architecture
-
 The application is built using a combination of computer vision libraries and a standard Python GUI framework. The architecture is designed to be modular, separating the user interface from the core processing logic.
 
 ### Key Components
