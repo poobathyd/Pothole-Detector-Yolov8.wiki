@@ -1,4 +1,4 @@
-# # Welcome to the Pothole Detector
+# Welcome to the Pothole Detector
 
 This Wiki provides in-depth documentation for the Pothole Detection and Analysis GUI project. While the main [README.md](../) provides a general overview and setup instructions, this Wiki dives deeper into the project's architecture, code structure, and underlying computer vision concepts.
 
